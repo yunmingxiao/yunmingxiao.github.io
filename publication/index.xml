@@ -5,12 +5,20 @@
     <link>https://yunmingxiao.github.io/publication/</link>
       <atom:link href="https://yunmingxiao.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Thu, 10 Jun 2027 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Wed, 11 Aug 2027 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://yunmingxiao.github.io/img/icon-192.png</url>
       <title>Publications</title>
       <link>https://yunmingxiao.github.io/publication/</link>
     </image>
+    
+    <item>
+      <title>Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale</title>
+      <link>https://yunmingxiao.github.io/publication/27security-truffle/</link>
+      <pubDate>Wed, 11 Aug 2027 00:00:00 +0000</pubDate>
+      <guid>https://yunmingxiao.github.io/publication/27security-truffle/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Beyond Low Prices: Evaluating Decentralized Compute as a Cloud Alternative</title>
@@ -97,14 +105,6 @@
       <link>https://yunmingxiao.github.io/publication/26-spruce/</link>
       <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://yunmingxiao.github.io/publication/26-spruce/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Pointing the Way, Hiding the Destination: Practical Private Dense Retrieval at Scale</title>
-      <link>https://yunmingxiao.github.io/publication/26-secure-rag/</link>
-      <pubDate>Thu, 27 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>https://yunmingxiao.github.io/publication/26-secure-rag/</guid>
       <description></description>
     </item>
     
