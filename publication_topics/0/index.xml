@@ -45,6 +45,14 @@
     </item>
     
     <item>
+      <title>SGuard: A Semantic Firewall for LLM Agents at the Network Gateway</title>
+      <link>https://yunmingxiao.github.io/publication/26-sguard/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:01 +0000</pubDate>
+      <guid>https://yunmingxiao.github.io/publication/26-sguard/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Backdoor in the Loop: Compromising Agentic Search via Malicious Retrievers</title>
       <link>https://yunmingxiao.github.io/publication/26-backdoor/</link>
       <pubDate>Wed, 30 Sep 2026 00:00:01 +0000</pubDate>
